@@ -3,7 +3,9 @@
 User-agent: MySafePlaceBot
 Disallow: /prive/
 
+# Le site de Plisur, un autre projet, partage ce domaine : lui est ouvert aux moteurs de recherche.
 User-agent: *
+Allow: /plisur/
 Disallow: /
 
 Sitemap: https://guillaume-piron-dev.github.io/sitemap.xml
